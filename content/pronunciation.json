@@ -1,0 +1,1239 @@
+{
+  "playlistUrl": "https://www.youtube.com/playlist?list=PLD6B222E02447DC07",
+  "playlistTitle": "BBC Learning English · English Pronunciation Tips",
+  "note": "44 個英式英語音。每個音對應 BBC Learning English 播放清單中的一支影片。嘴型說明與跟讀句是自寫的。",
+  "sounds": [
+    {
+      "id": "ih",
+      "ipa": "/ɪ/",
+      "group": "short-vowel",
+      "groupZh": "短母音",
+      "nameZh": "短母音 /ɪ/",
+      "tipZh": "短、放鬆。嘴微開，舌尖輕抵下齒，舌前部稍微抬高，但不要像中文「衣」又長又緊。sit 和 seat 不同，sit 用這個短音。",
+      "youtubeId": "TNFKG0yvDx4",
+      "examples": [
+        {
+          "word": "bid",
+          "ipa": "/bɪd/",
+          "meaning": "出價"
+        },
+        {
+          "word": "tip",
+          "ipa": "/tɪp/",
+          "meaning": "小費；尖端"
+        },
+        {
+          "word": "minute",
+          "ipa": "/ˈmɪnɪt/",
+          "meaning": "分鐘"
+        }
+      ],
+      "sentence": "I sit on the bed.",
+      "sentenceZh": "我坐在床上。"
+    },
+    {
+      "id": "e",
+      "ipa": "/e/",
+      "group": "short-vowel",
+      "groupZh": "短母音",
+      "nameZh": "短母音 /e/",
+      "tipZh": "嘴比 /ɪ/ 再開一點，唇向兩側微展，舌前部在中高的位置。bed 要短，不要發成中文「欸」那麼長。",
+      "youtubeId": "hLN1cdSTDo8",
+      "examples": [
+        {
+          "word": "dress",
+          "ipa": "/dres/",
+          "meaning": "洋裝"
+        },
+        {
+          "word": "head",
+          "ipa": "/hed/",
+          "meaning": "頭"
+        },
+        {
+          "word": "bed",
+          "ipa": "/bed/",
+          "meaning": "床"
+        }
+      ],
+      "sentence": "I rest my head.",
+      "sentenceZh": "我讓頭休息一下。"
+    },
+    {
+      "id": "ae",
+      "ipa": "/æ/",
+      "group": "short-vowel",
+      "groupZh": "短母音",
+      "nameZh": "短母音 /æ/",
+      "tipZh": "下巴放下，嘴張得比 /e/ 大，舌前部放低。cat 不是「開」，也不是「克」。對著鏡子看，嘴巴要明顯張開。",
+      "youtubeId": "qVhaIHk88a8",
+      "examples": [
+        {
+          "word": "trap",
+          "ipa": "/træp/",
+          "meaning": "陷阱"
+        },
+        {
+          "word": "stamp",
+          "ipa": "/stæmp/",
+          "meaning": "郵票"
+        },
+        {
+          "word": "back",
+          "ipa": "/bæk/",
+          "meaning": "後面；背部"
+        }
+      ],
+      "sentence": "The cat is black.",
+      "sentenceZh": "那隻貓是黑色的。"
+    },
+    {
+      "id": "uh",
+      "ipa": "/ʌ/",
+      "group": "short-vowel",
+      "groupZh": "短母音",
+      "nameZh": "短母音 /ʌ/",
+      "tipZh": "短而放鬆，嘴微開，舌頭放在中央偏低。cup 不要發成「卡」或「庫」。和 /æ/ 比，嘴巴沒有那麼扁、那麼開。",
+      "youtubeId": "PZwKFFp7V50",
+      "examples": [
+        {
+          "word": "strut",
+          "ipa": "/strʌt/",
+          "meaning": "闊步走"
+        },
+        {
+          "word": "mud",
+          "ipa": "/mʌd/",
+          "meaning": "泥巴"
+        },
+        {
+          "word": "love",
+          "ipa": "/lʌv/",
+          "meaning": "愛"
+        }
+      ],
+      "sentence": "I love a cup of tea.",
+      "sentenceZh": "我喜歡一杯茶。"
+    },
+    {
+      "id": "o",
+      "ipa": "/ɒ/",
+      "group": "short-vowel",
+      "groupZh": "短母音",
+      "nameZh": "短母音 /ɒ/",
+      "tipZh": "這是英式的短 o。嘴張圓，下巴下降，舌身放低靠後。hot、dog 不要發成美式的「哈」。",
+      "youtubeId": "MAk-XtHsyzM",
+      "examples": [
+        {
+          "word": "lot",
+          "ipa": "/lɒt/",
+          "meaning": "很多"
+        },
+        {
+          "word": "odd",
+          "ipa": "/ɒd/",
+          "meaning": "奇怪的"
+        },
+        {
+          "word": "wash",
+          "ipa": "/wɒʃ/",
+          "meaning": "洗"
+        }
+      ],
+      "sentence": "The dog is hot.",
+      "sentenceZh": "狗很熱。"
+    },
+    {
+      "id": "uu",
+      "ipa": "/ʊ/",
+      "group": "short-vowel",
+      "groupZh": "短母音",
+      "nameZh": "短母音 /ʊ/",
+      "tipZh": "短、圓唇、放鬆，舌後抬高。book 和 food 不同：book 短，food 長。嘴唇不要拉得很緊。",
+      "youtubeId": "eJ7dM_LU9t4",
+      "examples": [
+        {
+          "word": "foot",
+          "ipa": "/fʊt/",
+          "meaning": "腳"
+        },
+        {
+          "word": "put",
+          "ipa": "/pʊt/",
+          "meaning": "放"
+        },
+        {
+          "word": "good",
+          "ipa": "/ɡʊd/",
+          "meaning": "好的"
+        }
+      ],
+      "sentence": "Put the book here.",
+      "sentenceZh": "把書放在這裡。"
+    },
+    {
+      "id": "schwa",
+      "ipa": "/ə/",
+      "group": "short-vowel",
+      "groupZh": "短母音",
+      "nameZh": "弱讀母音 /ə/",
+      "tipZh": "最輕、最短的母音，出現在不重音的音節。嘴幾乎不出力，舌頭放在中央。about 的 a、teacher 的 er、of 都常是這個音。不要把每個母音都讀得很清楚。",
+      "youtubeId": "wg0P0oYkniE",
+      "examples": [
+        {
+          "word": "the",
+          "ipa": "/ðə/",
+          "meaning": "定冠詞"
+        },
+        {
+          "word": "of",
+          "ipa": "/əv/",
+          "meaning": "……的"
+        },
+        {
+          "word": "butter",
+          "ipa": "/ˈbʌtə/",
+          "meaning": "奶油"
+        }
+      ],
+      "sentence": "I have a cup of tea.",
+      "sentenceZh": "我有一杯茶。"
+    },
+    {
+      "id": "ee",
+      "ipa": "/iː/",
+      "group": "long-vowel",
+      "groupZh": "長母音",
+      "nameZh": "長母音 /iː/",
+      "tipZh": "長而緊。嘴角微向兩側，舌前部抬高靠近上顎，但不要碰到。see、sheep 可以拉長。它比 /ɪ/ 更長、更緊。",
+      "youtubeId": "RZmGzSb-6OM",
+      "examples": [
+        {
+          "word": "fleece",
+          "ipa": "/fliːs/",
+          "meaning": "羊毛"
+        },
+        {
+          "word": "sea",
+          "ipa": "/siː/",
+          "meaning": "海"
+        },
+        {
+          "word": "machine",
+          "ipa": "/məˈʃiːn/",
+          "meaning": "機器"
+        }
+      ],
+      "sentence": "I eat cheese.",
+      "sentenceZh": "我吃起司。"
+    },
+    {
+      "id": "ar",
+      "ipa": "/ɑː/",
+      "group": "long-vowel",
+      "groupZh": "長母音",
+      "nameZh": "長母音 /ɑː/",
+      "tipZh": "長音。嘴張大，舌身放低靠後，嘴唇不要圓。father、car 用這個音。英式 car 最後不發 r。",
+      "youtubeId": "uDHMuMQdBNw",
+      "examples": [
+        {
+          "word": "father",
+          "ipa": "/ˈfɑːðə/",
+          "meaning": "父親"
+        },
+        {
+          "word": "start",
+          "ipa": "/stɑːt/",
+          "meaning": "開始"
+        },
+        {
+          "word": "hard",
+          "ipa": "/hɑːd/",
+          "meaning": "困難的；硬的"
+        }
+      ],
+      "sentence": "My father is in the car.",
+      "sentenceZh": "我爸爸在車子裡。"
+    },
+    {
+      "id": "aw",
+      "ipa": "/ɔː/",
+      "group": "long-vowel",
+      "groupZh": "長母音",
+      "nameZh": "長母音 /ɔː/",
+      "tipZh": "長、圓唇，舌後抬起。thought、door、law 都是這個音。英式 door 最後不發 r，是一個長的圓唇音。",
+      "youtubeId": "KHllC40_u1Q",
+      "examples": [
+        {
+          "word": "law",
+          "ipa": "/lɔː/",
+          "meaning": "法律"
+        },
+        {
+          "word": "north",
+          "ipa": "/nɔːθ/",
+          "meaning": "北方"
+        },
+        {
+          "word": "war",
+          "ipa": "/wɔː/",
+          "meaning": "戰爭"
+        }
+      ],
+      "sentence": "The door is small.",
+      "sentenceZh": "門很小。"
+    },
+    {
+      "id": "oo",
+      "ipa": "/uː/",
+      "group": "long-vowel",
+      "groupZh": "長母音",
+      "nameZh": "長母音 /uː/",
+      "tipZh": "長、圓唇，舌後高，嘴唇稍向前。food、blue 比 /ʊ/ 更長、更緊。",
+      "youtubeId": "mnKEGLuEzV4",
+      "examples": [
+        {
+          "word": "blue",
+          "ipa": "/bluː/",
+          "meaning": "藍色"
+        },
+        {
+          "word": "two",
+          "ipa": "/tuː/",
+          "meaning": "二"
+        },
+        {
+          "word": "goose",
+          "ipa": "/ɡuːs/",
+          "meaning": "鵝"
+        }
+      ],
+      "sentence": "I eat food at two.",
+      "sentenceZh": "我兩點吃東西。"
+    },
+    {
+      "id": "er",
+      "ipa": "/ɜː/",
+      "group": "long-vowel",
+      "groupZh": "長母音",
+      "nameZh": "長母音 /ɜː/",
+      "tipZh": "長音，嘴唇放鬆微開，舌身在中央。bird、nurse、word 用這個音。英式不捲舌，最後也不發 r。不要發成「額」。",
+      "youtubeId": "zSJJWHymEPw",
+      "examples": [
+        {
+          "word": "nurse",
+          "ipa": "/nɜːs/",
+          "meaning": "護理師"
+        },
+        {
+          "word": "stir",
+          "ipa": "/stɜː/",
+          "meaning": "攪拌"
+        },
+        {
+          "word": "learn",
+          "ipa": "/lɜːn/",
+          "meaning": "學習"
+        }
+      ],
+      "sentence": "The nurse is at work.",
+      "sentenceZh": "護理師在工作。"
+    },
+    {
+      "id": "ey",
+      "ipa": "/eɪ/",
+      "group": "diphthong",
+      "groupZh": "雙元音",
+      "nameZh": "雙元音 /eɪ/",
+      "tipZh": "從 /e/ 滑向 /ɪ/，仍是一個音節。day、face 不是單一的「欸」，嘴巴會微微收小。",
+      "youtubeId": "5FMPlqlFt9g",
+      "examples": [
+        {
+          "word": "face",
+          "ipa": "/feɪs/",
+          "meaning": "臉"
+        },
+        {
+          "word": "day",
+          "ipa": "/deɪ/",
+          "meaning": "一天；白天"
+        },
+        {
+          "word": "break",
+          "ipa": "/breɪk/",
+          "meaning": "休息；打破"
+        }
+      ],
+      "sentence": "Have a good day.",
+      "sentenceZh": "祝你有美好的一天。"
+    },
+    {
+      "id": "ay",
+      "ipa": "/aɪ/",
+      "group": "diphthong",
+      "groupZh": "雙元音",
+      "nameZh": "雙元音 /aɪ/",
+      "tipZh": "嘴巴先張開，再滑向短的 /ɪ/。my、price 類似中文「愛」，但結尾收到短 i，不要拉成「衣」。",
+      "youtubeId": "Hb8COxAtl14",
+      "examples": [
+        {
+          "word": "price",
+          "ipa": "/praɪs/",
+          "meaning": "價格"
+        },
+        {
+          "word": "high",
+          "ipa": "/haɪ/",
+          "meaning": "高的"
+        },
+        {
+          "word": "try",
+          "ipa": "/traɪ/",
+          "meaning": "嘗試"
+        }
+      ],
+      "sentence": "I try my best.",
+      "sentenceZh": "我盡力而為。"
+    },
+    {
+      "id": "oy",
+      "ipa": "/ɔɪ/",
+      "group": "diphthong",
+      "groupZh": "雙元音",
+      "nameZh": "雙元音 /ɔɪ/",
+      "tipZh": "先圓唇發 /ɔ/，再滑向 /ɪ/。boy、choice 是一個音節裡的滑動。",
+      "youtubeId": "lFRrEI85IcM",
+      "examples": [
+        {
+          "word": "choice",
+          "ipa": "/tʃɔɪs/",
+          "meaning": "選擇"
+        },
+        {
+          "word": "noise",
+          "ipa": "/nɔɪz/",
+          "meaning": "噪音"
+        },
+        {
+          "word": "boy",
+          "ipa": "/bɔɪ/",
+          "meaning": "男孩"
+        }
+      ],
+      "sentence": "The boy is noisy.",
+      "sentenceZh": "男孩很吵。"
+    },
+    {
+      "id": "oh",
+      "ipa": "/əʊ/",
+      "group": "diphthong",
+      "groupZh": "雙元音",
+      "nameZh": "雙元音 /əʊ/",
+      "tipZh": "英式的 o。從中央、放鬆的 /ə/ 滑向圓唇的 /ʊ/。go、home 開頭不要太圓，先輕再收圓。這和美式的 /oʊ/ 不一樣。",
+      "youtubeId": "r1BRCG0P9C8",
+      "examples": [
+        {
+          "word": "boat",
+          "ipa": "/bəʊt/",
+          "meaning": "小船"
+        },
+        {
+          "word": "show",
+          "ipa": "/ʃəʊ/",
+          "meaning": "給……看"
+        },
+        {
+          "word": "know",
+          "ipa": "/nəʊ/",
+          "meaning": "知道"
+        }
+      ],
+      "sentence": "I go home.",
+      "sentenceZh": "我回家。"
+    },
+    {
+      "id": "ow",
+      "ipa": "/aʊ/",
+      "group": "diphthong",
+      "groupZh": "雙元音",
+      "nameZh": "雙元音 /aʊ/",
+      "tipZh": "嘴巴先大開，再收到圓唇。now、mouth 是從開的 /a/ 滑向 /ʊ/。",
+      "youtubeId": "9WDnVMQIaTs",
+      "examples": [
+        {
+          "word": "mouth",
+          "ipa": "/maʊθ/",
+          "meaning": "嘴"
+        },
+        {
+          "word": "now",
+          "ipa": "/naʊ/",
+          "meaning": "現在"
+        },
+        {
+          "word": "fowl",
+          "ipa": "/faʊl/",
+          "meaning": "家禽"
+        }
+      ],
+      "sentence": "I go out now.",
+      "sentenceZh": "我現在出去。"
+    },
+    {
+      "id": "ear",
+      "ipa": "/ɪə/",
+      "group": "diphthong",
+      "groupZh": "雙元音",
+      "nameZh": "雙元音 /ɪə/",
+      "tipZh": "從 /ɪ/ 滑向輕的 /ə/。here、near 在英式英語最後不發 r。",
+      "youtubeId": "vC0h4S0YPJc",
+      "examples": [
+        {
+          "word": "near",
+          "ipa": "/nɪə/",
+          "meaning": "靠近"
+        },
+        {
+          "word": "hear",
+          "ipa": "/hɪə/",
+          "meaning": "聽見"
+        },
+        {
+          "word": "weary",
+          "ipa": "/ˈwɪəri/",
+          "meaning": "疲倦的"
+        }
+      ],
+      "sentence": "Come here.",
+      "sentenceZh": "過來這裡。"
+    },
+    {
+      "id": "air",
+      "ipa": "/eə/",
+      "group": "diphthong",
+      "groupZh": "雙元音",
+      "nameZh": "雙元音 /eə/",
+      "tipZh": "從 /e/ 滑向 /ə/。hair、there 嘴先開一點，再放鬆。英式 there 最後不發 r。",
+      "youtubeId": "0J7-5maJJIk",
+      "examples": [
+        {
+          "word": "square",
+          "ipa": "/skweə/",
+          "meaning": "廣場"
+        },
+        {
+          "word": "fair",
+          "ipa": "/feə/",
+          "meaning": "公平的；淺色的"
+        },
+        {
+          "word": "pair",
+          "ipa": "/peə/",
+          "meaning": "一雙"
+        }
+      ],
+      "sentence": "Her hair is fair.",
+      "sentenceZh": "她的頭髮是淺色的。"
+    },
+    {
+      "id": "ure",
+      "ipa": "/ʊə/",
+      "group": "diphthong",
+      "groupZh": "雙元音",
+      "nameZh": "雙元音 /ʊə/",
+      "tipZh": "從短的圓唇 /ʊ/ 滑向 /ə/。tour、pure 可以這樣發。有些英國人現在把這個音併成 /ɔː/，BBC 仍把它分開教。",
+      "youtubeId": "nHSqluHrD-U",
+      "examples": [
+        {
+          "word": "tour",
+          "ipa": "/tʊə/",
+          "meaning": "旅行"
+        },
+        {
+          "word": "pure",
+          "ipa": "/pjʊə/",
+          "meaning": "純的"
+        },
+        {
+          "word": "cure",
+          "ipa": "/kjʊə/",
+          "meaning": "治癒"
+        }
+      ],
+      "sentence": "The tour is short.",
+      "sentenceZh": "這趟旅行很短。"
+    },
+    {
+      "id": "p",
+      "ipa": "/p/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /p/",
+      "tipZh": "雙唇閉緊，再打開，送出一小股氣。清音，聲帶不振動。詞首的 pen 可以拿一張紙試，紙會動。",
+      "youtubeId": "AZRREr7DqqM",
+      "examples": [
+        {
+          "word": "pack",
+          "ipa": "/pæk/",
+          "meaning": "打包"
+        },
+        {
+          "word": "pan",
+          "ipa": "/pæn/",
+          "meaning": "平底鍋"
+        },
+        {
+          "word": "pop",
+          "ipa": "/pɒp/",
+          "meaning": "爆開"
+        }
+      ],
+      "sentence": "I pack a pen.",
+      "sentenceZh": "我把筆收進行李。"
+    },
+    {
+      "id": "b",
+      "ipa": "/b/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /b/",
+      "tipZh": "嘴形和 /p/ 一樣，但聲帶要振動，氣比較少。bad 的一開始喉嚨有聲音。",
+      "youtubeId": "yP7aCKO6bTE",
+      "examples": [
+        {
+          "word": "back",
+          "ipa": "/bæk/",
+          "meaning": "後面"
+        },
+        {
+          "word": "habit",
+          "ipa": "/ˈhæbɪt/",
+          "meaning": "習慣"
+        },
+        {
+          "word": "job",
+          "ipa": "/dʒɒb/",
+          "meaning": "工作"
+        }
+      ],
+      "sentence": "I have a job.",
+      "sentenceZh": "我有一份工作。"
+    },
+    {
+      "id": "t",
+      "ipa": "/t/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /t/",
+      "tipZh": "舌尖抵住上齒齦（上排牙齒後面的那條稜），再放開送氣。清音。不要發成中文很重的「特」，也不要捲舌。",
+      "youtubeId": "0T1QYByMxrs",
+      "examples": [
+        {
+          "word": "tin",
+          "ipa": "/tɪn/",
+          "meaning": "錫罐"
+        },
+        {
+          "word": "button",
+          "ipa": "/ˈbʌtən/",
+          "meaning": "鈕扣"
+        },
+        {
+          "word": "get",
+          "ipa": "/ɡet/",
+          "meaning": "得到"
+        }
+      ],
+      "sentence": "I get a ticket.",
+      "sentenceZh": "我拿到一張票。"
+    },
+    {
+      "id": "d",
+      "ipa": "/d/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /d/",
+      "tipZh": "位置和 /t/ 一樣，舌尖抵齒齦，但聲帶振動。do、day 的一開始有聲音。",
+      "youtubeId": "qA5ZYC89oso",
+      "examples": [
+        {
+          "word": "did",
+          "ipa": "/dɪd/",
+          "meaning": "做了（do 的過去式）"
+        },
+        {
+          "word": "dame",
+          "ipa": "/deɪm/",
+          "meaning": "貴婦（舊用法）"
+        },
+        {
+          "word": "ladder",
+          "ipa": "/ˈlædə/",
+          "meaning": "梯子"
+        }
+      ],
+      "sentence": "I did the work.",
+      "sentenceZh": "我做了那份工作。"
+    },
+    {
+      "id": "k",
+      "ipa": "/k/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /k/",
+      "tipZh": "舌後抵住軟顎，再放開送氣。清音。cat、key、school 裡的 c 都是這個音。",
+      "youtubeId": "d1jyIpAmLe8",
+      "examples": [
+        {
+          "word": "came",
+          "ipa": "/keɪm/",
+          "meaning": "來了（come 的過去式）"
+        },
+        {
+          "word": "lucky",
+          "ipa": "/ˈlʌki/",
+          "meaning": "幸運的"
+        },
+        {
+          "word": "sick",
+          "ipa": "/sɪk/",
+          "meaning": "不舒服"
+        }
+      ],
+      "sentence": "Come to school.",
+      "sentenceZh": "來學校。"
+    },
+    {
+      "id": "g",
+      "ipa": "/g/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /g/",
+      "tipZh": "位置和 /k/ 一樣，聲帶振動。go 不要只剩氣音。",
+      "youtubeId": "9eAqj9EfeK0",
+      "examples": [
+        {
+          "word": "get",
+          "ipa": "/ɡet/",
+          "meaning": "得到"
+        },
+        {
+          "word": "giggle",
+          "ipa": "/ˈɡɪɡəl/",
+          "meaning": "咯咯笑"
+        },
+        {
+          "word": "ghost",
+          "ipa": "/ɡəʊst/",
+          "meaning": "鬼"
+        }
+      ],
+      "sentence": "I get a bag.",
+      "sentenceZh": "我拿一個袋子。"
+    },
+    {
+      "id": "f",
+      "ipa": "/f/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /f/",
+      "tipZh": "上齒輕碰下唇，讓氣從縫裡出來。清音，聲帶不振動。food、coffee 都有這個音。",
+      "youtubeId": "vE12RFyH-hY",
+      "examples": [
+        {
+          "word": "fat",
+          "ipa": "/fæt/",
+          "meaning": "胖的"
+        },
+        {
+          "word": "coffee",
+          "ipa": "/ˈkɒfi/",
+          "meaning": "咖啡"
+        },
+        {
+          "word": "fluff",
+          "ipa": "/flʌf/",
+          "meaning": "絨毛"
+        }
+      ],
+      "sentence": "I drink coffee.",
+      "sentenceZh": "我喝咖啡。"
+    },
+    {
+      "id": "v",
+      "ipa": "/v/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /v/",
+      "tipZh": "嘴形和 /f/ 一樣，上齒要碰到下唇，而且聲帶振動。very 不是 we，也不是 f。把手放在喉嚨，可以感覺振動。",
+      "youtubeId": "mO04G0v5a_c",
+      "examples": [
+        {
+          "word": "view",
+          "ipa": "/vjuː/",
+          "meaning": "景色"
+        },
+        {
+          "word": "heavy",
+          "ipa": "/ˈhevi/",
+          "meaning": "重的"
+        },
+        {
+          "word": "move",
+          "ipa": "/muːv/",
+          "meaning": "移動"
+        }
+      ],
+      "sentence": "I live in a flat.",
+      "sentenceZh": "我住在一間公寓。"
+    },
+    {
+      "id": "th",
+      "ipa": "/θ/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /θ/",
+      "tipZh": "舌尖輕放在上下齒之間，送氣，聲帶不振動。think、three 不是 s。對著鏡子，要看得到一點舌頭。",
+      "youtubeId": "b4Aj3k65HSo",
+      "examples": [
+        {
+          "word": "thin",
+          "ipa": "/θɪn/",
+          "meaning": "薄的"
+        },
+        {
+          "word": "think",
+          "ipa": "/θɪŋk/",
+          "meaning": "想"
+        },
+        {
+          "word": "path",
+          "ipa": "/pɑːθ/",
+          "meaning": "小路"
+        }
+      ],
+      "sentence": "I think it is three.",
+      "sentenceZh": "我想是三。"
+    },
+    {
+      "id": "dh",
+      "ipa": "/ð/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /ð/",
+      "tipZh": "舌頭的位置和 /θ/ 一樣，但聲帶振動。this、mother 不是 z，也不是 d。",
+      "youtubeId": "tu1t3Fn5Lw8",
+      "examples": [
+        {
+          "word": "this",
+          "ipa": "/ðɪs/",
+          "meaning": "這個"
+        },
+        {
+          "word": "other",
+          "ipa": "/ˈʌðə/",
+          "meaning": "其他的"
+        },
+        {
+          "word": "smooth",
+          "ipa": "/smuːð/",
+          "meaning": "光滑的"
+        }
+      ],
+      "sentence": "This is my mother.",
+      "sentenceZh": "這是我媽媽。"
+    },
+    {
+      "id": "s",
+      "ipa": "/s/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /s/",
+      "tipZh": "舌尖靠近齒齦，氣從中間細縫出來。清音。see 不要把舌頭伸到牙齒外面。",
+      "youtubeId": "QtH3vRXmvvo",
+      "examples": [
+        {
+          "word": "soon",
+          "ipa": "/suːn/",
+          "meaning": "很快"
+        },
+        {
+          "word": "mister",
+          "ipa": "/ˈmɪstə/",
+          "meaning": "先生"
+        },
+        {
+          "word": "hiss",
+          "ipa": "/hɪs/",
+          "meaning": "嘶嘶聲"
+        }
+      ],
+      "sentence": "I see the sun.",
+      "sentenceZh": "我看見太陽。"
+    },
+    {
+      "id": "z",
+      "ipa": "/z/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /z/",
+      "tipZh": "位置和 /s/ 一樣，聲帶振動。zoo 是這個音。is、roses 裡的 s 也常發成 /z/。",
+      "youtubeId": "o1ZvmX80t7Q",
+      "examples": [
+        {
+          "word": "zero",
+          "ipa": "/ˈzɪərəʊ/",
+          "meaning": "零"
+        },
+        {
+          "word": "music",
+          "ipa": "/ˈmjuːzɪk/",
+          "meaning": "音樂"
+        },
+        {
+          "word": "roses",
+          "ipa": "/ˈrəʊzɪz/",
+          "meaning": "玫瑰（複數）"
+        }
+      ],
+      "sentence": "These roses are his.",
+      "sentenceZh": "這些玫瑰是他的。"
+    },
+    {
+      "id": "sh",
+      "ipa": "/ʃ/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /ʃ/",
+      "tipZh": "嘴唇稍圓，舌身抬向硬顎，氣流比 /s/ 寬。she、shop 類似「許」，但嘴唇更圓。",
+      "youtubeId": "NF92RdZC6wE",
+      "examples": [
+        {
+          "word": "ship",
+          "ipa": "/ʃɪp/",
+          "meaning": "船"
+        },
+        {
+          "word": "sure",
+          "ipa": "/ʃʊə/",
+          "meaning": "確定的"
+        },
+        {
+          "word": "national",
+          "ipa": "/ˈnæʃənəl/",
+          "meaning": "國家的"
+        }
+      ],
+      "sentence": "She is in the shop.",
+      "sentenceZh": "她在商店裡。"
+    },
+    {
+      "id": "zh",
+      "ipa": "/ʒ/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /ʒ/",
+      "tipZh": "嘴形和 /ʃ/ 一樣，聲帶振動。這個音較少見，多在詞的中間，例如 vision、pleasure。",
+      "youtubeId": "bTxeAiBF61I",
+      "examples": [
+        {
+          "word": "pleasure",
+          "ipa": "/ˈpleʒə/",
+          "meaning": "愉快"
+        },
+        {
+          "word": "leisure",
+          "ipa": "/ˈleʒə/",
+          "meaning": "閒暇"
+        },
+        {
+          "word": "vision",
+          "ipa": "/ˈvɪʒən/",
+          "meaning": "視力；想像"
+        }
+      ],
+      "sentence": "It is a pleasure.",
+      "sentenceZh": "這是一件愉快的事。"
+    },
+    {
+      "id": "h",
+      "ipa": "/h/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /h/",
+      "tipZh": "嘴巴隨後面的母音張開，氣從喉嚨輕輕送出。hello 不要發成用力的「喝」。它只出現在母音前面。",
+      "youtubeId": "DM_gN6imoC8",
+      "examples": [
+        {
+          "word": "hot",
+          "ipa": "/hɒt/",
+          "meaning": "熱的"
+        },
+        {
+          "word": "whole",
+          "ipa": "/həʊl/",
+          "meaning": "全部"
+        },
+        {
+          "word": "ahead",
+          "ipa": "/əˈhed/",
+          "meaning": "在前面"
+        }
+      ],
+      "sentence": "He has a hat.",
+      "sentenceZh": "他有一頂帽子。"
+    },
+    {
+      "id": "ch",
+      "ipa": "/tʃ/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /tʃ/",
+      "tipZh": "先堵住氣流，像 /t/，立刻滑成 /ʃ/，合成一個音。cheese、chair、watch 都是清音。",
+      "youtubeId": "PykxZ5kkrjs",
+      "examples": [
+        {
+          "word": "teacher",
+          "ipa": "/ˈtiːtʃə/",
+          "meaning": "老師"
+        },
+        {
+          "word": "match",
+          "ipa": "/mætʃ/",
+          "meaning": "比賽"
+        },
+        {
+          "word": "church",
+          "ipa": "/tʃɜːtʃ/",
+          "meaning": "教堂"
+        }
+      ],
+      "sentence": "I watch a match.",
+      "sentenceZh": "我看一場比賽。"
+    },
+    {
+      "id": "j",
+      "ipa": "/dʒ/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /dʒ/",
+      "tipZh": "動作和 /tʃ/ 一樣，但聲帶振動。job、judge 不是單純的「朱」。",
+      "youtubeId": "0IeQmGdo7gQ",
+      "examples": [
+        {
+          "word": "judge",
+          "ipa": "/dʒʌdʒ/",
+          "meaning": "法官"
+        },
+        {
+          "word": "age",
+          "ipa": "/eɪdʒ/",
+          "meaning": "年齡"
+        },
+        {
+          "word": "soldier",
+          "ipa": "/ˈsəʊldʒə/",
+          "meaning": "士兵"
+        }
+      ],
+      "sentence": "He has a job.",
+      "sentenceZh": "他有一份工作。"
+    },
+    {
+      "id": "m",
+      "ipa": "/m/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /m/",
+      "tipZh": "雙唇閉住，氣從鼻子出來，聲帶振動。me、mum 都是這個音。",
+      "youtubeId": "0Te4Us8Tsv8",
+      "examples": [
+        {
+          "word": "hammer",
+          "ipa": "/ˈhæmə/",
+          "meaning": "鎚子"
+        },
+        {
+          "word": "mime",
+          "ipa": "/maɪm/",
+          "meaning": "默劇"
+        },
+        {
+          "word": "more",
+          "ipa": "/mɔː/",
+          "meaning": "更多"
+        }
+      ],
+      "sentence": "My mum is home.",
+      "sentenceZh": "我媽媽在家。"
+    },
+    {
+      "id": "n",
+      "ipa": "/n/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /n/",
+      "tipZh": "舌尖抵齒齦，氣從鼻子出來。no、sun 都是這個音。",
+      "youtubeId": "qkgucMjv4T0",
+      "examples": [
+        {
+          "word": "nice",
+          "ipa": "/naɪs/",
+          "meaning": "好的"
+        },
+        {
+          "word": "funny",
+          "ipa": "/ˈfʌni/",
+          "meaning": "好笑的"
+        },
+        {
+          "word": "son",
+          "ipa": "/sʌn/",
+          "meaning": "兒子"
+        }
+      ],
+      "sentence": "My son is nice.",
+      "sentenceZh": "我兒子人很好。"
+    },
+    {
+      "id": "ng",
+      "ipa": "/ŋ/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /ŋ/",
+      "tipZh": "舌後抵軟顎，氣從鼻子出來。sing、long 的結尾是這個音，不要多加一個 /g/。sing 不是 sin-g。anger 這個字裡，ŋ 後面有時還有 /g/。",
+      "youtubeId": "rgWse3tloTw",
+      "examples": [
+        {
+          "word": "rung",
+          "ipa": "/rʌŋ/",
+          "meaning": "梯級"
+        },
+        {
+          "word": "anger",
+          "ipa": "/ˈæŋɡə/",
+          "meaning": "生氣"
+        },
+        {
+          "word": "thanks",
+          "ipa": "/θæŋks/",
+          "meaning": "謝謝"
+        }
+      ],
+      "sentence": "I sing a song.",
+      "sentenceZh": "我唱一首歌。"
+    },
+    {
+      "id": "l",
+      "ipa": "/l/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /l/",
+      "tipZh": "舌尖抵齒齦，氣從舌頭兩邊出來。詞首的 like 比較清楚。詞尾的 feel 舌後稍抬，不要發成「哦」或「烏」。",
+      "youtubeId": "CwWLgmMk0Z0",
+      "examples": [
+        {
+          "word": "light",
+          "ipa": "/laɪt/",
+          "meaning": "光；燈"
+        },
+        {
+          "word": "valley",
+          "ipa": "/ˈvæli/",
+          "meaning": "山谷"
+        },
+        {
+          "word": "feel",
+          "ipa": "/fiːl/",
+          "meaning": "感覺"
+        }
+      ],
+      "sentence": "I like the light.",
+      "sentenceZh": "我喜歡這盞燈。"
+    },
+    {
+      "id": "r",
+      "ipa": "/r/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /r/",
+      "tipZh": "英式 r 是舌尖稍抬、靠近齒齦後方，不彈、也不顫。right 的開頭有 r。母音後面通常不發：car 沒有 r。只有 r 後面緊接著母音才發，例如 red、sorry。",
+      "youtubeId": "Lxuo14hjP_8",
+      "examples": [
+        {
+          "word": "right",
+          "ipa": "/raɪt/",
+          "meaning": "對的；右邊"
+        },
+        {
+          "word": "wrong",
+          "ipa": "/rɒŋ/",
+          "meaning": "錯的"
+        },
+        {
+          "word": "sorry",
+          "ipa": "/ˈsɒri/",
+          "meaning": "抱歉"
+        }
+      ],
+      "sentence": "Sorry, you are right.",
+      "sentenceZh": "抱歉，你是對的。"
+    },
+    {
+      "id": "w",
+      "ipa": "/w/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /w/",
+      "tipZh": "嘴唇收圓，舌後抬高，再滑開。we、water 是這個音。上齒不要碰下唇，那會變成 /v/。",
+      "youtubeId": "HzhPB1hXG-o",
+      "examples": [
+        {
+          "word": "wet",
+          "ipa": "/wet/",
+          "meaning": "濕的"
+        },
+        {
+          "word": "one",
+          "ipa": "/wʌn/",
+          "meaning": "一"
+        },
+        {
+          "word": "when",
+          "ipa": "/wen/",
+          "meaning": "什麼時候"
+        }
+      ],
+      "sentence": "We want water.",
+      "sentenceZh": "我們想要水。"
+    },
+    {
+      "id": "y",
+      "ipa": "/j/",
+      "group": "consonant",
+      "groupZh": "子音",
+      "nameZh": "子音 /j/",
+      "tipZh": "舌前抬高靠近硬顎，很快滑進後面的母音。yes、you 開頭有一個很短的「衣」，但它不是一個完整的母音。",
+      "youtubeId": "_Fi9E6Yw-qg",
+      "examples": [
+        {
+          "word": "yet",
+          "ipa": "/jet/",
+          "meaning": "尚未"
+        },
+        {
+          "word": "use",
+          "ipa": "/juːz/",
+          "meaning": "使用"
+        },
+        {
+          "word": "beauty",
+          "ipa": "/ˈbjuːti/",
+          "meaning": "美麗"
+        }
+      ],
+      "sentence": "Yes, you can.",
+      "sentenceZh": "是的，你可以。"
+    }
+  ]
+}

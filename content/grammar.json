@@ -1,0 +1,1121 @@
+{
+  "note": "順序對應 British Council A1–A2 的常見起點，從 am/is/are 開始。每點先看例句，再看中文規則，然後三題。請追加自己的例句與解析，不要貼上文法書原文。",
+  "points": [
+    {
+      "id": "be-present",
+      "level": "A1",
+      "title": "am / is / are",
+      "titleZh": "be 動詞現在式",
+      "examples": [
+        {
+          "en": "I am from Taiwan.",
+          "zh": "我來自台灣。"
+        },
+        {
+          "en": "She is a teacher.",
+          "zh": "她是老師。"
+        },
+        {
+          "en": "They are at home.",
+          "zh": "他們在家。"
+        }
+      ],
+      "ruleZh": "be 動詞的現在式有三個形：am、is、are。I 用 am。he、she、it 用 is。you、we、they 用 are。否定在後面加 not：I am not tired. She is not here. 疑問把 am / is / are 放到主詞前面：Are you a student?",
+      "shortRuleZh": "I 用 am，he / she / it 用 is，you / we / they 用 are。",
+      "reviewPrompt": "My brother ___ a teacher.",
+      "reviewAnswer": "is",
+      "questions": [
+        {
+          "id": "be-present-1",
+          "contentId": "be-present",
+          "prompt": "I ___ a student.",
+          "choices": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answerIndex": 0,
+          "explanation": "主詞是 I，be 動詞用 am。"
+        },
+        {
+          "id": "be-present-2",
+          "contentId": "be-present",
+          "prompt": "She ___ at home today.",
+          "choices": [
+            "am",
+            "are",
+            "is"
+          ],
+          "answerIndex": 2,
+          "explanation": "she 是第三人稱單數，用 is。"
+        },
+        {
+          "id": "be-present-3",
+          "contentId": "be-present",
+          "prompt": "They ___ my friends.",
+          "choices": [
+            "am",
+            "are",
+            "is"
+          ],
+          "answerIndex": 1,
+          "explanation": "they 是複數，用 are。"
+        }
+      ]
+    },
+    {
+      "id": "subject-pronouns",
+      "level": "A1",
+      "title": "I, you, he, she, it, we, they",
+      "titleZh": "主詞代名詞",
+      "examples": [
+        {
+          "en": "I am Cervan.",
+          "zh": "我是 Cervan。"
+        },
+        {
+          "en": "She is my mother.",
+          "zh": "她是我媽媽。"
+        },
+        {
+          "en": "They are my friends.",
+          "zh": "他們是我的朋友。"
+        }
+      ],
+      "ruleZh": "主詞代名詞用來代替名詞，避免一直重複名字。I 我（永遠大寫）、you 你或你們、he 他、she 她、it 它或這件事、we 我們、they 他們、她們或它們。Tom and I 用 we。一個男生用 he，一個女生用 she。複數的人或東西用 they。",
+      "shortRuleZh": "用代名詞代替名詞。I 永遠大寫。Tom and I 是 we。",
+      "reviewPrompt": "My father is tired. ___ is at home.",
+      "reviewAnswer": "He",
+      "questions": [
+        {
+          "id": "subject-pronouns-1",
+          "contentId": "subject-pronouns",
+          "prompt": "My mother is kind. ___ cooks dinner.",
+          "choices": [
+            "She",
+            "He",
+            "It"
+          ],
+          "answerIndex": 0,
+          "explanation": "my mother 是女性，用 She。"
+        },
+        {
+          "id": "subject-pronouns-2",
+          "contentId": "subject-pronouns",
+          "prompt": "Tom and I study English. ___ are students.",
+          "choices": [
+            "They",
+            "You",
+            "We"
+          ],
+          "answerIndex": 2,
+          "explanation": "Tom and I 包含我，所以用 We。"
+        },
+        {
+          "id": "subject-pronouns-3",
+          "contentId": "subject-pronouns",
+          "prompt": "The books are new. ___ are on the desk.",
+          "choices": [
+            "She",
+            "They",
+            "It"
+          ],
+          "answerIndex": 1,
+          "explanation": "books 是複數，用 They。一件東西才用 It。"
+        }
+      ]
+    },
+    {
+      "id": "possessive-adjectives",
+      "level": "A1",
+      "title": "my, your, his, her, its, our, their",
+      "titleZh": "所有格形容詞",
+      "examples": [
+        {
+          "en": "This is my book.",
+          "zh": "這是我的書。"
+        },
+        {
+          "en": "Her coat is black.",
+          "zh": "她的外套是黑色的。"
+        },
+        {
+          "en": "Their flat is small.",
+          "zh": "他們的公寓很小。"
+        }
+      ],
+      "ruleZh": "所有格形容詞放在名詞前面，表示「誰的」。I → my，you → your，he → his，she → her，it → its，we → our，they → their。its 沒有撇號。it's 是 it is，不是「它的」。",
+      "shortRuleZh": "所有格放在名詞前。its 沒有撇號；it's 是 it is。",
+      "reviewPrompt": "This is ___ book.（我的）",
+      "reviewAnswer": "my",
+      "questions": [
+        {
+          "id": "possessive-adjectives-1",
+          "contentId": "possessive-adjectives",
+          "prompt": "I have a brother. ___ name is Tom.",
+          "choices": [
+            "My",
+            "I",
+            "Me"
+          ],
+          "answerIndex": 0,
+          "explanation": "I 的所有格是 My，後面才接名詞 name。"
+        },
+        {
+          "id": "possessive-adjectives-2",
+          "contentId": "possessive-adjectives",
+          "prompt": "She likes ___ job.",
+          "choices": [
+            "she",
+            "his",
+            "her"
+          ],
+          "answerIndex": 2,
+          "explanation": "主詞 she 的所有格是 her。his 是「他的」。"
+        },
+        {
+          "id": "possessive-adjectives-3",
+          "contentId": "possessive-adjectives",
+          "prompt": "The cat sits on ___ bed.",
+          "choices": [
+            "it",
+            "its",
+            "it's"
+          ],
+          "answerIndex": 1,
+          "explanation": "「它的」是 its，沒有撇號。it's 是 it is。"
+        }
+      ]
+    },
+    {
+      "id": "articles-a-an",
+      "level": "A1",
+      "title": "a / an",
+      "titleZh": "不定冠詞 a / an",
+      "examples": [
+        {
+          "en": "I have a book.",
+          "zh": "我有一本書。"
+        },
+        {
+          "en": "She eats an apple.",
+          "zh": "她吃一顆蘋果。"
+        },
+        {
+          "en": "It takes an hour.",
+          "zh": "這要一個小時。"
+        }
+      ],
+      "ruleZh": "a 和 an 都表示「一個」，用在可數名詞的單數。後面的音是子音，用 a：a book。後面的音是母音，用 an：an apple。看的是發音，不是字母。hour 的 h 不發音，開頭是母音，所以是 an hour。",
+      "shortRuleZh": "子音音用 a，母音音用 an。hour 因為 h 不發音，用 an。",
+      "reviewPrompt": "I need ___ ticket.",
+      "reviewAnswer": "a",
+      "questions": [
+        {
+          "id": "articles-a-an-1",
+          "contentId": "articles-a-an",
+          "prompt": "She is ___ teacher.",
+          "choices": [
+            "a",
+            "an",
+            "the"
+          ],
+          "answerIndex": 0,
+          "explanation": "teacher 開頭是子音 /t/，所以用 a。這裡是「一位老師」。"
+        },
+        {
+          "id": "articles-a-an-2",
+          "contentId": "articles-a-an",
+          "prompt": "I eat ___ egg.",
+          "choices": [
+            "a",
+            "the",
+            "an"
+          ],
+          "answerIndex": 2,
+          "explanation": "egg 開頭是母音音 /e/，所以用 an。"
+        },
+        {
+          "id": "articles-a-an-3",
+          "contentId": "articles-a-an",
+          "prompt": "It takes ___ hour.",
+          "choices": [
+            "the",
+            "an",
+            "a"
+          ],
+          "answerIndex": 1,
+          "explanation": "hour 的 h 不發音，開頭是母音，所以用 an，不是 a。"
+        }
+      ]
+    },
+    {
+      "id": "plural-nouns",
+      "level": "A1",
+      "title": "plural nouns",
+      "titleZh": "名詞複數",
+      "examples": [
+        {
+          "en": "I have two books.",
+          "zh": "我有兩本書。"
+        },
+        {
+          "en": "Three buses stop here.",
+          "zh": "三輛公車在這裡停。"
+        },
+        {
+          "en": "Two families live on my street.",
+          "zh": "兩戶人家住在我這條街上。"
+        }
+      ],
+      "ruleZh": "可數名詞變複數，一般在字尾加 -s：book → books。字尾是 s、x、ch、sh，加 -es：bus → buses，box → boxes。子音加 y 結尾時，去 y 再加 -ies：family → families。",
+      "shortRuleZh": "一般加 -s。s / x / ch / sh 結尾加 -es。子音 + y 改成 -ies。",
+      "reviewPrompt": "one box, two ___",
+      "reviewAnswer": "boxes",
+      "questions": [
+        {
+          "id": "plural-nouns-1",
+          "contentId": "plural-nouns",
+          "prompt": "one book, two ___",
+          "choices": [
+            "books",
+            "bookes",
+            "book"
+          ],
+          "answerIndex": 0,
+          "explanation": "book 的複數直接加 -s：books。"
+        },
+        {
+          "id": "plural-nouns-2",
+          "contentId": "plural-nouns",
+          "prompt": "one bus, two ___",
+          "choices": [
+            "bus",
+            "buss",
+            "buses"
+          ],
+          "answerIndex": 2,
+          "explanation": "bus 以 s 結尾，複數加 -es：buses。"
+        },
+        {
+          "id": "plural-nouns-3",
+          "contentId": "plural-nouns",
+          "prompt": "one family, two ___",
+          "choices": [
+            "familyes",
+            "families",
+            "familys"
+          ],
+          "answerIndex": 1,
+          "explanation": "子音加 y 結尾，去 y 加 -ies。family → families。"
+        }
+      ]
+    },
+    {
+      "id": "demonstratives",
+      "level": "A1",
+      "title": "this, that, these, those",
+      "titleZh": "指示詞",
+      "examples": [
+        {
+          "en": "This pen is mine.",
+          "zh": "這支筆是我的。"
+        },
+        {
+          "en": "That shop is far.",
+          "zh": "那家商店很遠。"
+        },
+        {
+          "en": "These shoes are new.",
+          "zh": "這雙鞋是新的。"
+        }
+      ],
+      "ruleZh": "this 這個、that 那個、these 這些、those 那些。靠近自己用 this / these，遠一點用 that / those。this 和 that 接單數，these 和 those 接複數。",
+      "shortRuleZh": "近處用 this / these，遠處用 that / those。單數 this / that，複數 these / those。",
+      "reviewPrompt": "___ are my friends over there.",
+      "reviewAnswer": "Those",
+      "questions": [
+        {
+          "id": "demonstratives-1",
+          "contentId": "demonstratives",
+          "prompt": "筆在我手上。___ pen is mine.",
+          "choices": [
+            "This",
+            "That",
+            "These"
+          ],
+          "answerIndex": 0,
+          "explanation": "東西在近處，而且 pen 是單數，用 This。"
+        },
+        {
+          "id": "demonstratives-2",
+          "contentId": "demonstratives",
+          "prompt": "那些鞋子在遠處。___ shoes are old.",
+          "choices": [
+            "These",
+            "That",
+            "Those"
+          ],
+          "answerIndex": 2,
+          "explanation": "遠處而且是複數，用 Those。That 只能接單數。"
+        },
+        {
+          "id": "demonstratives-3",
+          "contentId": "demonstratives",
+          "prompt": "杯子在我旁邊。___ is my cup.",
+          "choices": [
+            "These",
+            "This",
+            "That"
+          ],
+          "answerIndex": 1,
+          "explanation": "靠近我的一件東西用 This。These 要接複數。"
+        }
+      ]
+    },
+    {
+      "id": "have-got",
+      "level": "A1",
+      "title": "have got / has got",
+      "titleZh": "有：have got",
+      "examples": [
+        {
+          "en": "I've got a small flat.",
+          "zh": "我有一間小公寓。"
+        },
+        {
+          "en": "She's got a brother.",
+          "zh": "她有一個兄弟。"
+        },
+        {
+          "en": "They've got two tickets.",
+          "zh": "他們有兩張票。"
+        }
+      ],
+      "ruleZh": "英式英語常用 have got / has got 表示「擁有」。I、you、we、they 用 have got。he、she、it 用 has got。否定是 haven't got / hasn't got。疑問把 have 或 has 放在主詞前面：Have you got a pen? 美式英語常只說 have。這裡練英式的 have got。",
+      "shortRuleZh": "I / you / we / they 用 have got。he / she / it 用 has got。",
+      "reviewPrompt": "She ___ a new coat.",
+      "reviewAnswer": "has got",
+      "questions": [
+        {
+          "id": "have-got-1",
+          "contentId": "have-got",
+          "prompt": "She ___ a brother.",
+          "choices": [
+            "has got",
+            "have got",
+            "is got"
+          ],
+          "answerIndex": 0,
+          "explanation": "she 是第三人稱單數，用 has got。沒有 is got 這個形式。"
+        },
+        {
+          "id": "have-got-2",
+          "contentId": "have-got",
+          "prompt": "They ___ two tickets.",
+          "choices": [
+            "has got",
+            "got",
+            "have got"
+          ],
+          "answerIndex": 2,
+          "explanation": "they 用 have got。只有 got 時，前面還需要 have 或 has。"
+        },
+        {
+          "id": "have-got-3",
+          "contentId": "have-got",
+          "prompt": "___ you got a pen?",
+          "choices": [
+            "Do",
+            "Have",
+            "Has"
+          ],
+          "answerIndex": 1,
+          "explanation": "you 用 have。疑問句把 Have 放在前面：Have you got a pen?"
+        }
+      ]
+    },
+    {
+      "id": "present-simple",
+      "level": "A1",
+      "title": "present simple",
+      "titleZh": "現在簡單式：肯定句",
+      "examples": [
+        {
+          "en": "I study English every day.",
+          "zh": "我每天學英文。"
+        },
+        {
+          "en": "She works in a school.",
+          "zh": "她在學校工作。"
+        },
+        {
+          "en": "He watches a film at the weekend.",
+          "zh": "他週末看電影。"
+        }
+      ],
+      "ruleZh": "現在簡單式用來談習慣、事實和固定發生的事。I、you、we、they 用原形。he、she、it 要在動詞後面加 -s。字尾是 ch、sh、s、x、o 時加 -es：watch → watches，go → goes。子音加 y 時去 y 加 -ies：study → studies。",
+      "shortRuleZh": "I / you / we / they 用原形。he / she / it 加 -s 或 -es。",
+      "reviewPrompt": "She ___ tea every morning.",
+      "reviewAnswer": "drinks",
+      "questions": [
+        {
+          "id": "present-simple-1",
+          "contentId": "present-simple",
+          "prompt": "I ___ breakfast at home.",
+          "choices": [
+            "eat",
+            "eats",
+            "eating"
+          ],
+          "answerIndex": 0,
+          "explanation": "主詞是 I，現在簡單式用原形 eat。"
+        },
+        {
+          "id": "present-simple-2",
+          "contentId": "present-simple",
+          "prompt": "She ___ tea every morning.",
+          "choices": [
+            "drink",
+            "drinking",
+            "drinks"
+          ],
+          "answerIndex": 2,
+          "explanation": "she 是第三人稱單數，drink 要加 -s：drinks。"
+        },
+        {
+          "id": "present-simple-3",
+          "contentId": "present-simple",
+          "prompt": "My brother ___ football on Saturday.",
+          "choices": [
+            "playes",
+            "plays",
+            "play"
+          ],
+          "answerIndex": 1,
+          "explanation": "brother 是 he，動詞加 -s。play → plays，不是 playes。"
+        }
+      ]
+    },
+    {
+      "id": "present-simple-questions",
+      "level": "A1",
+      "title": "do / does",
+      "titleZh": "現在簡單式：否定與疑問",
+      "examples": [
+        {
+          "en": "I don't eat meat.",
+          "zh": "我不吃肉。"
+        },
+        {
+          "en": "She doesn't work on Sunday.",
+          "zh": "她星期日不工作。"
+        },
+        {
+          "en": "Do they live in Taipei?",
+          "zh": "他們住在台北嗎？"
+        }
+      ],
+      "ruleZh": "現在簡單式的否定和疑問要用 do 或 does，不是在動詞上直接加 not。I、you、we、they 用 do / don't。he、she、it 用 does / doesn't。does 或 doesn't 後面的動詞回到原形，不要再加 -s：She doesn't work. 疑問句：Do you live in Taipei? Does he like tea?",
+      "shortRuleZh": "一般用 do / don't。he / she / it 用 does / doesn't，後面動詞用原形。",
+      "reviewPrompt": "___ he like tea?",
+      "reviewAnswer": "Does",
+      "questions": [
+        {
+          "id": "present-simple-questions-1",
+          "contentId": "present-simple-questions",
+          "prompt": "I ___ meat.",
+          "choices": [
+            "don't eat",
+            "doesn't eat",
+            "am not eat"
+          ],
+          "answerIndex": 0,
+          "explanation": "主詞 I 的否定用 don't，後面加原形 eat。"
+        },
+        {
+          "id": "present-simple-questions-2",
+          "contentId": "present-simple-questions",
+          "prompt": "She ___ on Sunday.",
+          "choices": [
+            "don't work",
+            "doesn't works",
+            "doesn't work"
+          ],
+          "answerIndex": 2,
+          "explanation": "she 用 doesn't。doesn't 後面用原形 work，不能再加 -s。"
+        },
+        {
+          "id": "present-simple-questions-3",
+          "contentId": "present-simple-questions",
+          "prompt": "___ they live in Taipei?",
+          "choices": [
+            "Are",
+            "Do",
+            "Does"
+          ],
+          "answerIndex": 1,
+          "explanation": "they 的現在簡單式疑問用 Do。Are 是 be 動詞，不和 live 這樣用。"
+        }
+      ]
+    },
+    {
+      "id": "adverbs-of-frequency",
+      "level": "A1",
+      "title": "always, usually, often, sometimes, never",
+      "titleZh": "頻率副詞",
+      "examples": [
+        {
+          "en": "I always drink tea in the morning.",
+          "zh": "我早上總是喝茶。"
+        },
+        {
+          "en": "She is often busy.",
+          "zh": "她常常很忙。"
+        },
+        {
+          "en": "He never plays football.",
+          "zh": "他從不踢足球。"
+        }
+      ],
+      "ruleZh": "always 總是、usually 通常、often 常常、sometimes 有時候、never 從不。頻率副詞放在一般動詞前面：I always drink tea. 放在 am / is / are 後面：She is often busy. never 本身就是否定，不要再加 don't。",
+      "shortRuleZh": "頻率副詞放在一般動詞前、be 動詞後。never 不要再加 don't。",
+      "reviewPrompt": "I ___ walk to work.（總是）",
+      "reviewAnswer": "always",
+      "questions": [
+        {
+          "id": "adverbs-of-frequency-1",
+          "contentId": "adverbs-of-frequency",
+          "prompt": "哪一句是這裡要學的語序？",
+          "choices": [
+            "She is always busy.",
+            "She always is busy.",
+            "She is busy always."
+          ],
+          "answerIndex": 0,
+          "explanation": "頻率副詞放在 am / is / are 後面：She is always busy."
+        },
+        {
+          "id": "adverbs-of-frequency-2",
+          "contentId": "adverbs-of-frequency",
+          "prompt": "I ___ to work.（我總是走路上班）",
+          "choices": [
+            "walk always",
+            "am always walk",
+            "always walk"
+          ],
+          "answerIndex": 2,
+          "explanation": "always 放在一般動詞前面：I always walk to work."
+        },
+        {
+          "id": "adverbs-of-frequency-3",
+          "contentId": "adverbs-of-frequency",
+          "prompt": "He ___ football.",
+          "choices": [
+            "doesn't never play",
+            "never plays",
+            "plays never"
+          ],
+          "answerIndex": 1,
+          "explanation": "never 放在動詞前面。它已經表示否定，不要再加 doesn't。"
+        }
+      ]
+    },
+    {
+      "id": "there-is-are",
+      "level": "A1",
+      "title": "there is / there are",
+      "titleZh": "there is / there are",
+      "examples": [
+        {
+          "en": "There is a book on the desk.",
+          "zh": "桌上有一本書。"
+        },
+        {
+          "en": "There are two shops near my flat.",
+          "zh": "我的公寓附近有兩家商店。"
+        },
+        {
+          "en": "Is there a bank near here?",
+          "zh": "這附近有銀行嗎？"
+        }
+      ],
+      "ruleZh": "there is 和 there are 用來說明某個地方「有」什麼，不是「他們是」。單數用 there is：There is a book on the desk. 複數用 there are：There are two shops. 疑問把 is 或 are 放在前面：Is there a bank near here?",
+      "shortRuleZh": "單數 there is，複數 there are。疑問把 is / are 放前面。",
+      "reviewPrompt": "There ___ a park near my flat.",
+      "reviewAnswer": "is",
+      "questions": [
+        {
+          "id": "there-is-are-1",
+          "contentId": "there-is-are",
+          "prompt": "There ___ a book on the desk.",
+          "choices": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answerIndex": 0,
+          "explanation": "a book 是單數，用 There is。"
+        },
+        {
+          "id": "there-is-are-2",
+          "contentId": "there-is-are",
+          "prompt": "There ___ two shops near my flat.",
+          "choices": [
+            "is",
+            "have",
+            "are"
+          ],
+          "answerIndex": 2,
+          "explanation": "two shops 是複數，用 There are。"
+        },
+        {
+          "id": "there-is-are-3",
+          "contentId": "there-is-are",
+          "prompt": "___ there a bank near here?",
+          "choices": [
+            "Do",
+            "Is",
+            "Are"
+          ],
+          "answerIndex": 1,
+          "explanation": "a bank 是單數，疑問用 Is there。"
+        }
+      ]
+    },
+    {
+      "id": "prepositions-place",
+      "level": "A1",
+      "title": "in, on, under, next to",
+      "titleZh": "地方介系詞",
+      "examples": [
+        {
+          "en": "I am in the kitchen.",
+          "zh": "我在廚房裡。"
+        },
+        {
+          "en": "The cup is on the table.",
+          "zh": "杯子在桌上。"
+        },
+        {
+          "en": "The shop is next to the station.",
+          "zh": "商店在車站旁邊。"
+        }
+      ],
+      "ruleZh": "in 在裡面，on 在表面上，under 在下面，next to 在旁邊。I am in the kitchen. The cup is on the table. The shoes are under the bed. The shop is next to the station.",
+      "shortRuleZh": "in 在裡面，on 在表面上，under 在下面，next to 在旁邊。",
+      "reviewPrompt": "The shoes are ___ the bed.",
+      "reviewAnswer": "under",
+      "questions": [
+        {
+          "id": "prepositions-place-1",
+          "contentId": "prepositions-place",
+          "prompt": "I am ___ the kitchen.",
+          "choices": [
+            "in",
+            "on",
+            "under"
+          ],
+          "answerIndex": 0,
+          "explanation": "人在房間裡面，用 in the kitchen。"
+        },
+        {
+          "id": "prepositions-place-2",
+          "contentId": "prepositions-place",
+          "prompt": "杯子在桌面上。The cup is ___ the table.",
+          "choices": [
+            "in",
+            "next to",
+            "on"
+          ],
+          "answerIndex": 2,
+          "explanation": "在表面的上面用 on。"
+        },
+        {
+          "id": "prepositions-place-3",
+          "contentId": "prepositions-place",
+          "prompt": "商店在車站旁邊。The shop is ___ the station.",
+          "choices": [
+            "under",
+            "next to",
+            "on"
+          ],
+          "answerIndex": 1,
+          "explanation": "在旁邊用 next to。"
+        }
+      ]
+    },
+    {
+      "id": "can",
+      "level": "A1",
+      "title": "can / can't",
+      "titleZh": "can：能力與請求",
+      "examples": [
+        {
+          "en": "I can swim.",
+          "zh": "我會游泳。"
+        },
+        {
+          "en": "She can drive.",
+          "zh": "她會開車。"
+        },
+        {
+          "en": "Can you help me?",
+          "zh": "你可以幫我嗎？"
+        }
+      ],
+      "ruleZh": "can 表示能力或禮貌的請求。後面直接加原形動詞，不加 to，也不加 -s。She can drive. 不是 She cans drive，也不是 She can to drive. 否定是 can't 或 cannot。疑問把 can 放在前面：Can you help me?",
+      "shortRuleZh": "can 後面用原形，不加 to，也不加 -s。否定是 can't。",
+      "reviewPrompt": "He ___ cook.",
+      "reviewAnswer": "can",
+      "questions": [
+        {
+          "id": "can-1",
+          "contentId": "can",
+          "prompt": "She ___ drive.",
+          "choices": [
+            "can",
+            "cans",
+            "can to"
+          ],
+          "answerIndex": 0,
+          "explanation": "can 不隨 he / she 加 -s，後面也不加 to。"
+        },
+        {
+          "id": "can-2",
+          "contentId": "can",
+          "prompt": "___ you help me?",
+          "choices": [
+            "Do can",
+            "Are",
+            "Can"
+          ],
+          "answerIndex": 2,
+          "explanation": "請求或能力的疑問把 Can 放在主詞前面。"
+        },
+        {
+          "id": "can-3",
+          "contentId": "can",
+          "prompt": "I ___ come today.（我今天不能來）",
+          "choices": [
+            "am not can",
+            "can't",
+            "don't can"
+          ],
+          "answerIndex": 1,
+          "explanation": "can 的否定是 can't。不要說 don't can。"
+        }
+      ]
+    },
+    {
+      "id": "object-pronouns",
+      "level": "A1",
+      "title": "me, you, him, her, it, us, them",
+      "titleZh": "受詞代名詞",
+      "examples": [
+        {
+          "en": "She helps me.",
+          "zh": "她幫助我。"
+        },
+        {
+          "en": "I like them.",
+          "zh": "我喜歡他們。"
+        },
+        {
+          "en": "This tea is for you.",
+          "zh": "這杯茶是給你的。"
+        }
+      ],
+      "ruleZh": "受詞代名詞放在動詞或介系詞後面。I → me，you → you，he → him，she → her，it → it，we → us，they → them。She helps me. I like them. her book 的 her 是「她的」；help her 的 her 是「她」。",
+      "shortRuleZh": "動詞或介系詞後面用 me / him / her / us / them。",
+      "reviewPrompt": "She helps ___.（我）",
+      "reviewAnswer": "me",
+      "questions": [
+        {
+          "id": "object-pronouns-1",
+          "contentId": "object-pronouns",
+          "prompt": "My mother helps ___.",
+          "choices": [
+            "me",
+            "I",
+            "my"
+          ],
+          "answerIndex": 0,
+          "explanation": "helps 後面要接受詞。I 的受詞是 me。"
+        },
+        {
+          "id": "object-pronouns-2",
+          "contentId": "object-pronouns",
+          "prompt": "I know Tom. I like ___.",
+          "choices": [
+            "he",
+            "his",
+            "him"
+          ],
+          "answerIndex": 2,
+          "explanation": "Tom 是男生，放在 like 後面用 him。"
+        },
+        {
+          "id": "object-pronouns-3",
+          "contentId": "object-pronouns",
+          "prompt": "These shoes are new. I like ___.",
+          "choices": [
+            "their",
+            "them",
+            "they"
+          ],
+          "answerIndex": 1,
+          "explanation": "shoes 是複數，放在 like 後面用 them。"
+        }
+      ]
+    },
+    {
+      "id": "present-continuous",
+      "level": "A1",
+      "title": "present continuous",
+      "titleZh": "現在進行式",
+      "examples": [
+        {
+          "en": "I am cooking dinner now.",
+          "zh": "我現在正在做晚餐。"
+        },
+        {
+          "en": "She is watching a film.",
+          "zh": "她正在看電影。"
+        },
+        {
+          "en": "They are listening to music.",
+          "zh": "他們正在聽音樂。"
+        }
+      ],
+      "ruleZh": "現在進行式是 am / is / are + 動詞-ing，用來談現在正在做的事，常和 now、at the moment 或 Listen! 一起出現。每天的習慣用現在簡單式：I cook dinner every day. 正在做才用進行式：I am cooking dinner now. watch → watching。短母音而且最後是子音加母音加子音時，最後的子音要重複：sit → sitting。",
+      "shortRuleZh": "正在做的事用 am / is / are + 動詞-ing。習慣用現在簡單式。",
+      "reviewPrompt": "She is ___ a film now.",
+      "reviewAnswer": "watching",
+      "questions": [
+        {
+          "id": "present-continuous-1",
+          "contentId": "present-continuous",
+          "prompt": "I ___ dinner now.",
+          "choices": [
+            "am cooking",
+            "cook",
+            "cooking"
+          ],
+          "answerIndex": 0,
+          "explanation": "now 表示正在發生。I 要用 am cooking。只有 cooking 會少了 am。"
+        },
+        {
+          "id": "present-continuous-2",
+          "contentId": "present-continuous",
+          "prompt": "She ___ a film at the moment.",
+          "choices": [
+            "watches",
+            "watch",
+            "is watching"
+          ],
+          "answerIndex": 2,
+          "explanation": "at the moment 表示此刻。she 用 is watching。watches 是習慣，不是此刻。"
+        },
+        {
+          "id": "present-continuous-3",
+          "contentId": "present-continuous",
+          "prompt": "Listen! They ___ to music.",
+          "choices": [
+            "listens",
+            "are listening",
+            "listen"
+          ],
+          "answerIndex": 1,
+          "explanation": "Listen! 表示此刻正在發生。they 用 are listening。"
+        }
+      ]
+    },
+    {
+      "id": "imperatives",
+      "level": "A1",
+      "title": "imperatives",
+      "titleZh": "祈使句",
+      "examples": [
+        {
+          "en": "Open the window, please.",
+          "zh": "請打開窗戶。"
+        },
+        {
+          "en": "Be quiet, please.",
+          "zh": "請安靜。"
+        },
+        {
+          "en": "Don't be late.",
+          "zh": "不要遲到。"
+        }
+      ],
+      "ruleZh": "祈使句用來請別人做事或給指示。用動詞原形，通常不寫主詞。Open the window, please. 否定用 Don't + 原形：Don't open the door. Don't be late.",
+      "shortRuleZh": "祈使句用原形，通常不寫主詞。否定用 Don't + 原形。",
+      "reviewPrompt": "___ the door, please.",
+      "reviewAnswer": "Open",
+      "questions": [
+        {
+          "id": "imperatives-1",
+          "contentId": "imperatives",
+          "prompt": "___ the window, please.",
+          "choices": [
+            "Open",
+            "Opens",
+            "Opening"
+          ],
+          "answerIndex": 0,
+          "explanation": "祈使句用原形 Open，不加 -s，也不用 -ing。"
+        },
+        {
+          "id": "imperatives-2",
+          "contentId": "imperatives",
+          "prompt": "___ quiet, please.",
+          "choices": [
+            "Are",
+            "Is",
+            "Be"
+          ],
+          "answerIndex": 2,
+          "explanation": "請某人進入某個狀態，用原形 Be。Be quiet 是請別人安靜。"
+        },
+        {
+          "id": "imperatives-3",
+          "contentId": "imperatives",
+          "prompt": "___ sit here.",
+          "choices": [
+            "No",
+            "Don't",
+            "Not"
+          ],
+          "answerIndex": 1,
+          "explanation": "否定祈使句用 Don't + 原形：Don't sit here."
+        }
+      ]
+    },
+    {
+      "id": "past-be",
+      "level": "A2",
+      "title": "was / were",
+      "titleZh": "be 動詞過去式",
+      "examples": [
+        {
+          "en": "I was tired yesterday.",
+          "zh": "我昨天很累。"
+        },
+        {
+          "en": "She was at home.",
+          "zh": "她當時在家。"
+        },
+        {
+          "en": "They were at school.",
+          "zh": "他們當時在學校。"
+        }
+      ],
+      "ruleZh": "be 的過去式是 was 和 were。I、he、she、it 用 was。you、we、they 用 were。you 即使只指一個人，過去式也是 were，不是 was。否定是 was not / wasn't、were not / weren't。昨天、去年這類過去時間常用它。",
+      "shortRuleZh": "I / he / she / it 用 was。you / we / they 用 were。",
+      "reviewPrompt": "You ___ at home yesterday.",
+      "reviewAnswer": "were",
+      "questions": [
+        {
+          "id": "past-be-1",
+          "contentId": "past-be",
+          "prompt": "I ___ tired yesterday.",
+          "choices": [
+            "was",
+            "were",
+            "am"
+          ],
+          "answerIndex": 0,
+          "explanation": "I 的過去式是 was。yesterday 表示過去，不用 am。"
+        },
+        {
+          "id": "past-be-2",
+          "contentId": "past-be",
+          "prompt": "You ___ at home yesterday.",
+          "choices": [
+            "was",
+            "are",
+            "were"
+          ],
+          "answerIndex": 2,
+          "explanation": "you 的過去式一律用 were，即使只有一個人。"
+        },
+        {
+          "id": "past-be-3",
+          "contentId": "past-be",
+          "prompt": "They ___ at school yesterday.",
+          "choices": [
+            "is",
+            "were",
+            "was"
+          ],
+          "answerIndex": 1,
+          "explanation": "they 的過去式用 were。"
+        }
+      ]
+    },
+    {
+      "id": "going-to",
+      "level": "A2",
+      "title": "going to",
+      "titleZh": "打算：going to",
+      "examples": [
+        {
+          "en": "I am going to study tonight.",
+          "zh": "我今晚打算唸書。"
+        },
+        {
+          "en": "She is going to cook dinner.",
+          "zh": "她打算做晚餐。"
+        },
+        {
+          "en": "Are you going to come?",
+          "zh": "你要來嗎？"
+        }
+      ],
+      "ruleZh": "be going to + 原形，用來談已經有的打算。前面仍然用 am / is / are：I am going to study. She is going to cook. going to 後面是原形，不是 -ing，也不加 -s。疑問：Are they going to come?",
+      "shortRuleZh": "am / is / are + going to + 原形，表示打算。",
+      "reviewPrompt": "She is going to ___ dinner.",
+      "reviewAnswer": "cook",
+      "questions": [
+        {
+          "id": "going-to-1",
+          "contentId": "going-to",
+          "prompt": "I ___ going to study tonight.",
+          "choices": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answerIndex": 0,
+          "explanation": "I 用 am。I am going to study tonight."
+        },
+        {
+          "id": "going-to-2",
+          "contentId": "going-to",
+          "prompt": "She is going to ___ dinner.",
+          "choices": [
+            "cooking",
+            "cooks",
+            "cook"
+          ],
+          "answerIndex": 2,
+          "explanation": "going to 後面用原形 cook，不用 cooking 或 cooks。"
+        },
+        {
+          "id": "going-to-3",
+          "contentId": "going-to",
+          "prompt": "___ they going to come tomorrow?",
+          "choices": [
+            "Do",
+            "Are",
+            "Is"
+          ],
+          "answerIndex": 1,
+          "explanation": "they 用 are。疑問句：Are they going to come tomorrow?"
+        }
+      ]
+    }
+  ]
+}

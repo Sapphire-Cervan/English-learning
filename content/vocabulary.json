@@ -1,0 +1,817 @@
+{
+  "note": "一天一個單元，每單元 3 到 5 個字。前三個單元用 BBC Easy English Conversations 的日常生活主題。請只追加自己的例句。",
+  "units": [
+    {
+      "id": "morning-start",
+      "title": "起床與工作",
+      "source": "BBC Learning English「Easy English Conversations」的日常生活主題。例句是自寫的，不是逐字抄錄。"
+    },
+    {
+      "id": "daytime",
+      "title": "白天的活動",
+      "source": "BBC Learning English「Easy English Conversations」的日常生活主題。例句是自寫的，不是逐字抄錄。"
+    },
+    {
+      "id": "evening",
+      "title": "晚上",
+      "source": "BBC Learning English「Easy English Conversations」的日常生活主題。例句是自寫的，不是逐字抄錄。"
+    },
+    {
+      "id": "home",
+      "title": "住的地方",
+      "source": "初級日常生活。之後可依 English Vocabulary in Use Elementary 的主題自行追加；請寫自己的例句，不要貼上書中原文。"
+    },
+    {
+      "id": "people",
+      "title": "家人與朋友",
+      "source": "初級日常生活。之後可依 English Vocabulary in Use Elementary 的主題自行追加；請寫自己的例句，不要貼上書中原文。"
+    },
+    {
+      "id": "food-1",
+      "title": "茶與食物",
+      "source": "初級日常生活。之後可依 English Vocabulary in Use Elementary 的主題自行追加；請寫自己的例句，不要貼上書中原文。"
+    },
+    {
+      "id": "food-2",
+      "title": "更多食物",
+      "source": "初級日常生活。之後可依 English Vocabulary in Use Elementary 的主題自行追加；請寫自己的例句，不要貼上書中原文。"
+    },
+    {
+      "id": "town",
+      "title": "街上的地方",
+      "source": "初級日常生活。之後可依 English Vocabulary in Use Elementary 的主題自行追加；請寫自己的例句，不要貼上書中原文。"
+    },
+    {
+      "id": "dayparts",
+      "title": "一天的時間",
+      "source": "初級日常生活。之後可依 English Vocabulary in Use Elementary 的主題自行追加；請寫自己的例句，不要貼上書中原文。"
+    },
+    {
+      "id": "calendar",
+      "title": "今天與週末",
+      "source": "初級日常生活。之後可依 English Vocabulary in Use Elementary 的主題自行追加；請寫自己的例句，不要貼上書中原文。"
+    },
+    {
+      "id": "transport",
+      "title": "交通",
+      "source": "初級日常生活。之後可依 English Vocabulary in Use Elementary 的主題自行追加；請寫自己的例句，不要貼上書中原文。"
+    },
+    {
+      "id": "feelings",
+      "title": "感覺",
+      "source": "初級日常生活。之後可依 English Vocabulary in Use Elementary 的主題自行追加；請寫自己的例句，不要貼上書中原文。"
+    },
+    {
+      "id": "study",
+      "title": "學習",
+      "source": "初級日常生活。之後可依 English Vocabulary in Use Elementary 的主題自行追加；請寫自己的例句，不要貼上書中原文。"
+    },
+    {
+      "id": "verbs-1",
+      "title": "想要與需要",
+      "source": "初級日常生活。之後可依 English Vocabulary in Use Elementary 的主題自行追加；請寫自己的例句，不要貼上書中原文。"
+    },
+    {
+      "id": "verbs-2",
+      "title": "生活動詞",
+      "source": "初級日常生活。之後可依 English Vocabulary in Use Elementary 的主題自行追加；請寫自己的例句，不要貼上書中原文。"
+    },
+    {
+      "id": "free-time",
+      "title": "休閒",
+      "source": "初級日常生活。之後可依 English Vocabulary in Use Elementary 的主題自行追加；請寫自己的例句，不要貼上書中原文。"
+    },
+    {
+      "id": "weather",
+      "title": "天氣",
+      "source": "初級日常生活。之後可依 English Vocabulary in Use Elementary 的主題自行追加；請寫自己的例句，不要貼上書中原文。"
+    },
+    {
+      "id": "clothes",
+      "title": "衣服",
+      "source": "初級日常生活。之後可依 English Vocabulary in Use Elementary 的主題自行追加；請寫自己的例句，不要貼上書中原文。"
+    }
+  ],
+  "words": [
+    {
+      "id": "wake-up",
+      "unitId": "morning-start",
+      "word": "wake up",
+      "ipa": "/weɪk ʌp/",
+      "posZh": "片語動詞",
+      "meaning": "醒來",
+      "example": "I wake up at seven o'clock.",
+      "exampleZh": "我七點醒來。"
+    },
+    {
+      "id": "shower",
+      "unitId": "morning-start",
+      "word": "shower",
+      "ipa": "/ˈʃaʊə/",
+      "posZh": "名詞",
+      "meaning": "淋浴",
+      "example": "I have a shower in the morning.",
+      "exampleZh": "我早上淋浴。"
+    },
+    {
+      "id": "breakfast",
+      "unitId": "morning-start",
+      "word": "breakfast",
+      "ipa": "/ˈbrekfəst/",
+      "posZh": "名詞",
+      "meaning": "早餐",
+      "example": "I eat breakfast at home.",
+      "exampleZh": "我在家吃早餐。"
+    },
+    {
+      "id": "work",
+      "unitId": "morning-start",
+      "word": "work",
+      "ipa": "/wɜːk/",
+      "posZh": "動詞",
+      "meaning": "工作",
+      "example": "I work in an office.",
+      "exampleZh": "我在辦公室工作。"
+    },
+    {
+      "id": "listen",
+      "unitId": "daytime",
+      "word": "listen",
+      "ipa": "/ˈlɪsən/",
+      "posZh": "動詞",
+      "meaning": "聽",
+      "example": "I listen to music on the bus.",
+      "exampleZh": "我在公車上聽音樂。"
+    },
+    {
+      "id": "lunch",
+      "unitId": "daytime",
+      "word": "lunch",
+      "ipa": "/lʌntʃ/",
+      "posZh": "名詞",
+      "meaning": "午餐",
+      "example": "I have lunch at twelve.",
+      "exampleZh": "我十二點吃午餐。"
+    },
+    {
+      "id": "exercise",
+      "unitId": "daytime",
+      "word": "exercise",
+      "ipa": "/ˈeksəsaɪz/",
+      "posZh": "動詞",
+      "meaning": "運動",
+      "example": "I exercise after work.",
+      "exampleZh": "我下班後運動。"
+    },
+    {
+      "id": "cook",
+      "unitId": "daytime",
+      "word": "cook",
+      "ipa": "/kʊk/",
+      "posZh": "動詞",
+      "meaning": "做菜",
+      "example": "I cook dinner for my family.",
+      "exampleZh": "我為家人做晚餐。"
+    },
+    {
+      "id": "dinner",
+      "unitId": "evening",
+      "word": "dinner",
+      "ipa": "/ˈdɪnə/",
+      "posZh": "名詞",
+      "meaning": "晚餐",
+      "example": "We have dinner at seven.",
+      "exampleZh": "我們七點吃晚餐。"
+    },
+    {
+      "id": "film",
+      "unitId": "evening",
+      "word": "film",
+      "ipa": "/fɪlm/",
+      "posZh": "名詞",
+      "meaning": "電影",
+      "example": "I watch a film after dinner.",
+      "exampleZh": "晚餐後我看一部電影。"
+    },
+    {
+      "id": "go-to-bed",
+      "unitId": "evening",
+      "word": "go to bed",
+      "ipa": "/ˌɡəʊ tə ˈbed/",
+      "posZh": "片語",
+      "meaning": "上床睡覺",
+      "example": "I go to bed at eleven.",
+      "exampleZh": "我十一點上床睡覺。"
+    },
+    {
+      "id": "brush-my-teeth",
+      "unitId": "evening",
+      "word": "brush my teeth",
+      "ipa": "/ˌbrʌʃ maɪ ˈtiːθ/",
+      "posZh": "片語",
+      "meaning": "刷牙",
+      "example": "I brush my teeth before bed.",
+      "exampleZh": "我睡前刷牙。"
+    },
+    {
+      "id": "house",
+      "unitId": "home",
+      "word": "house",
+      "ipa": "/haʊs/",
+      "posZh": "名詞",
+      "meaning": "房子",
+      "example": "I live in a small house.",
+      "exampleZh": "我住在一間小房子。"
+    },
+    {
+      "id": "flat",
+      "unitId": "home",
+      "word": "flat",
+      "ipa": "/flæt/",
+      "posZh": "名詞",
+      "meaning": "公寓（英式）",
+      "example": "My flat is near the station.",
+      "exampleZh": "我的公寓靠近車站。"
+    },
+    {
+      "id": "kitchen",
+      "unitId": "home",
+      "word": "kitchen",
+      "ipa": "/ˈkɪtʃɪn/",
+      "posZh": "名詞",
+      "meaning": "廚房",
+      "example": "I cook in the kitchen.",
+      "exampleZh": "我在廚房做菜。"
+    },
+    {
+      "id": "bathroom",
+      "unitId": "home",
+      "word": "bathroom",
+      "ipa": "/ˈbɑːθruːm/",
+      "posZh": "名詞",
+      "meaning": "浴室",
+      "example": "I have a shower in the bathroom.",
+      "exampleZh": "我在浴室淋浴。"
+    },
+    {
+      "id": "family",
+      "unitId": "people",
+      "word": "family",
+      "ipa": "/ˈfæməli/",
+      "posZh": "名詞",
+      "meaning": "家人",
+      "example": "My family is in Taiwan.",
+      "exampleZh": "我的家人在台灣。"
+    },
+    {
+      "id": "mother",
+      "unitId": "people",
+      "word": "mother",
+      "ipa": "/ˈmʌðə/",
+      "posZh": "名詞",
+      "meaning": "媽媽",
+      "example": "My mother cooks dinner.",
+      "exampleZh": "我媽媽做晚餐。"
+    },
+    {
+      "id": "father",
+      "unitId": "people",
+      "word": "father",
+      "ipa": "/ˈfɑːðə/",
+      "posZh": "名詞",
+      "meaning": "爸爸",
+      "example": "My father works in a shop.",
+      "exampleZh": "我爸爸在商店工作。"
+    },
+    {
+      "id": "friend",
+      "unitId": "people",
+      "word": "friend",
+      "ipa": "/frend/",
+      "posZh": "名詞",
+      "meaning": "朋友",
+      "example": "I meet a friend for tea.",
+      "exampleZh": "我和朋友喝茶見面。"
+    },
+    {
+      "id": "tea",
+      "unitId": "food-1",
+      "word": "tea",
+      "ipa": "/tiː/",
+      "posZh": "名詞",
+      "meaning": "茶",
+      "example": "I drink tea in the afternoon.",
+      "exampleZh": "我下午喝茶。"
+    },
+    {
+      "id": "coffee",
+      "unitId": "food-1",
+      "word": "coffee",
+      "ipa": "/ˈkɒfi/",
+      "posZh": "名詞",
+      "meaning": "咖啡",
+      "example": "She drinks coffee at breakfast.",
+      "exampleZh": "她早餐時喝咖啡。"
+    },
+    {
+      "id": "rice",
+      "unitId": "food-1",
+      "word": "rice",
+      "ipa": "/raɪs/",
+      "posZh": "名詞",
+      "meaning": "米飯",
+      "example": "I eat rice for lunch.",
+      "exampleZh": "我午餐吃米飯。"
+    },
+    {
+      "id": "bread",
+      "unitId": "food-1",
+      "word": "bread",
+      "ipa": "/bred/",
+      "posZh": "名詞",
+      "meaning": "麵包",
+      "example": "I eat bread for breakfast.",
+      "exampleZh": "我早餐吃麵包。"
+    },
+    {
+      "id": "water",
+      "unitId": "food-2",
+      "word": "water",
+      "ipa": "/ˈwɔːtə/",
+      "posZh": "名詞",
+      "meaning": "水",
+      "example": "Can I have some water?",
+      "exampleZh": "我可以喝點水嗎？"
+    },
+    {
+      "id": "fruit",
+      "unitId": "food-2",
+      "word": "fruit",
+      "ipa": "/fruːt/",
+      "posZh": "名詞",
+      "meaning": "水果",
+      "example": "I eat fruit every day.",
+      "exampleZh": "我每天吃水果。"
+    },
+    {
+      "id": "vegetables",
+      "unitId": "food-2",
+      "word": "vegetables",
+      "ipa": "/ˈvedʒtəbəlz/",
+      "posZh": "名詞",
+      "meaning": "蔬菜",
+      "example": "We cook vegetables for dinner.",
+      "exampleZh": "我們晚餐煮蔬菜。"
+    },
+    {
+      "id": "chicken",
+      "unitId": "food-2",
+      "word": "chicken",
+      "ipa": "/ˈtʃɪkɪn/",
+      "posZh": "名詞",
+      "meaning": "雞肉",
+      "example": "I like chicken and rice.",
+      "exampleZh": "我喜歡雞肉配飯。"
+    },
+    {
+      "id": "shop",
+      "unitId": "town",
+      "word": "shop",
+      "ipa": "/ʃɒp/",
+      "posZh": "名詞",
+      "meaning": "商店",
+      "example": "The shop opens at nine o'clock.",
+      "exampleZh": "商店九點開門。"
+    },
+    {
+      "id": "station",
+      "unitId": "town",
+      "word": "station",
+      "ipa": "/ˈsteɪʃən/",
+      "posZh": "名詞",
+      "meaning": "車站",
+      "example": "I walk to the station.",
+      "exampleZh": "我走路去車站。"
+    },
+    {
+      "id": "park",
+      "unitId": "town",
+      "word": "park",
+      "ipa": "/pɑːk/",
+      "posZh": "名詞",
+      "meaning": "公園",
+      "example": "We walk in the park.",
+      "exampleZh": "我們在公園散步。"
+    },
+    {
+      "id": "school",
+      "unitId": "town",
+      "word": "school",
+      "ipa": "/skuːl/",
+      "posZh": "名詞",
+      "meaning": "學校",
+      "example": "She goes to school by bus.",
+      "exampleZh": "她搭公車上學。"
+    },
+    {
+      "id": "morning",
+      "unitId": "dayparts",
+      "word": "morning",
+      "ipa": "/ˈmɔːnɪŋ/",
+      "posZh": "名詞",
+      "meaning": "早上",
+      "example": "I read in the morning.",
+      "exampleZh": "我早上閱讀。"
+    },
+    {
+      "id": "afternoon",
+      "unitId": "dayparts",
+      "word": "afternoon",
+      "ipa": "/ˌɑːftəˈnuːn/",
+      "posZh": "名詞",
+      "meaning": "下午",
+      "example": "I study in the afternoon.",
+      "exampleZh": "我下午唸書。"
+    },
+    {
+      "id": "evening",
+      "unitId": "dayparts",
+      "word": "evening",
+      "ipa": "/ˈiːvnɪŋ/",
+      "posZh": "名詞",
+      "meaning": "傍晚",
+      "example": "We have dinner in the evening.",
+      "exampleZh": "我們傍晚吃晚餐。"
+    },
+    {
+      "id": "today",
+      "unitId": "dayparts",
+      "word": "today",
+      "ipa": "/təˈdeɪ/",
+      "posZh": "副詞",
+      "meaning": "今天",
+      "example": "I am at home today.",
+      "exampleZh": "我今天在家。"
+    },
+    {
+      "id": "tomorrow",
+      "unitId": "calendar",
+      "word": "tomorrow",
+      "ipa": "/təˈmɒrəʊ/",
+      "posZh": "副詞",
+      "meaning": "明天",
+      "example": "I work tomorrow morning.",
+      "exampleZh": "我明天早上去工作。"
+    },
+    {
+      "id": "yesterday",
+      "unitId": "calendar",
+      "word": "yesterday",
+      "ipa": "/ˈjestədeɪ/",
+      "posZh": "副詞",
+      "meaning": "昨天",
+      "example": "I was tired yesterday.",
+      "exampleZh": "我昨天很累。"
+    },
+    {
+      "id": "week",
+      "unitId": "calendar",
+      "word": "week",
+      "ipa": "/wiːk/",
+      "posZh": "名詞",
+      "meaning": "一週",
+      "example": "I exercise three times a week.",
+      "exampleZh": "我一週運動三次。"
+    },
+    {
+      "id": "weekend",
+      "unitId": "calendar",
+      "word": "weekend",
+      "ipa": "/ˌwiːkˈend/",
+      "posZh": "名詞",
+      "meaning": "週末",
+      "example": "I see my family at the weekend.",
+      "exampleZh": "我週末和家人見面。"
+    },
+    {
+      "id": "bus",
+      "unitId": "transport",
+      "word": "bus",
+      "ipa": "/bʌs/",
+      "posZh": "名詞",
+      "meaning": "公車",
+      "example": "I take the bus to work.",
+      "exampleZh": "我搭公車上班。"
+    },
+    {
+      "id": "train",
+      "unitId": "transport",
+      "word": "train",
+      "ipa": "/treɪn/",
+      "posZh": "名詞",
+      "meaning": "火車",
+      "example": "The train is late today.",
+      "exampleZh": "今天火車誤點。"
+    },
+    {
+      "id": "car",
+      "unitId": "transport",
+      "word": "car",
+      "ipa": "/kɑː/",
+      "posZh": "名詞",
+      "meaning": "車子",
+      "example": "We go to the park by car.",
+      "exampleZh": "我們開車去公園。"
+    },
+    {
+      "id": "ticket",
+      "unitId": "transport",
+      "word": "ticket",
+      "ipa": "/ˈtɪkɪt/",
+      "posZh": "名詞",
+      "meaning": "票",
+      "example": "I buy a ticket at the station.",
+      "exampleZh": "我在車站買票。"
+    },
+    {
+      "id": "happy",
+      "unitId": "feelings",
+      "word": "happy",
+      "ipa": "/ˈhæpi/",
+      "posZh": "形容詞",
+      "meaning": "開心",
+      "example": "I am happy today.",
+      "exampleZh": "我今天很開心。"
+    },
+    {
+      "id": "tired",
+      "unitId": "feelings",
+      "word": "tired",
+      "ipa": "/ˈtaɪəd/",
+      "posZh": "形容詞",
+      "meaning": "累",
+      "example": "I am tired after work.",
+      "exampleZh": "我下班後很累。"
+    },
+    {
+      "id": "hungry",
+      "unitId": "feelings",
+      "word": "hungry",
+      "ipa": "/ˈhʌŋɡri/",
+      "posZh": "形容詞",
+      "meaning": "餓",
+      "example": "I am hungry before lunch.",
+      "exampleZh": "我午餐前會餓。"
+    },
+    {
+      "id": "busy",
+      "unitId": "feelings",
+      "word": "busy",
+      "ipa": "/ˈbɪzi/",
+      "posZh": "形容詞",
+      "meaning": "忙",
+      "example": "She is busy in the morning.",
+      "exampleZh": "她早上很忙。"
+    },
+    {
+      "id": "student",
+      "unitId": "study",
+      "word": "student",
+      "ipa": "/ˈstjuːdənt/",
+      "posZh": "名詞",
+      "meaning": "學生",
+      "example": "I am a student.",
+      "exampleZh": "我是學生。"
+    },
+    {
+      "id": "teacher",
+      "unitId": "study",
+      "word": "teacher",
+      "ipa": "/ˈtiːtʃə/",
+      "posZh": "名詞",
+      "meaning": "老師",
+      "example": "My teacher is kind.",
+      "exampleZh": "我的老師人很好。"
+    },
+    {
+      "id": "study",
+      "unitId": "study",
+      "word": "study",
+      "ipa": "/ˈstʌdi/",
+      "posZh": "動詞",
+      "meaning": "唸書；學習",
+      "example": "I study English every day.",
+      "exampleZh": "我每天學英文。"
+    },
+    {
+      "id": "read",
+      "unitId": "study",
+      "word": "read",
+      "ipa": "/riːd/",
+      "posZh": "動詞",
+      "meaning": "閱讀",
+      "example": "I read a book every week.",
+      "exampleZh": "我每週讀一本書。"
+    },
+    {
+      "id": "go",
+      "unitId": "verbs-1",
+      "word": "go",
+      "ipa": "/ɡəʊ/",
+      "posZh": "動詞",
+      "meaning": "去",
+      "example": "I go to work at eight.",
+      "exampleZh": "我八點去上班。"
+    },
+    {
+      "id": "want",
+      "unitId": "verbs-1",
+      "word": "want",
+      "ipa": "/wɒnt/",
+      "posZh": "動詞",
+      "meaning": "想要",
+      "example": "I want a cup of tea.",
+      "exampleZh": "我想要一杯茶。"
+    },
+    {
+      "id": "like",
+      "unitId": "verbs-1",
+      "word": "like",
+      "ipa": "/laɪk/",
+      "posZh": "動詞",
+      "meaning": "喜歡",
+      "example": "I like films.",
+      "exampleZh": "我喜歡電影。"
+    },
+    {
+      "id": "need",
+      "unitId": "verbs-1",
+      "word": "need",
+      "ipa": "/niːd/",
+      "posZh": "動詞",
+      "meaning": "需要",
+      "example": "I need a ticket.",
+      "exampleZh": "我需要一張票。"
+    },
+    {
+      "id": "live",
+      "unitId": "verbs-2",
+      "word": "live",
+      "ipa": "/lɪv/",
+      "posZh": "動詞",
+      "meaning": "住",
+      "example": "I live in Taipei.",
+      "exampleZh": "我住在台北。"
+    },
+    {
+      "id": "eat",
+      "unitId": "verbs-2",
+      "word": "eat",
+      "ipa": "/iːt/",
+      "posZh": "動詞",
+      "meaning": "吃",
+      "example": "I eat breakfast with my family.",
+      "exampleZh": "我和家人一起吃早餐。"
+    },
+    {
+      "id": "drink",
+      "unitId": "verbs-2",
+      "word": "drink",
+      "ipa": "/drɪŋk/",
+      "posZh": "動詞",
+      "meaning": "喝",
+      "example": "I drink water every day.",
+      "exampleZh": "我每天喝水。"
+    },
+    {
+      "id": "sleep",
+      "unitId": "verbs-2",
+      "word": "sleep",
+      "ipa": "/sliːp/",
+      "posZh": "動詞",
+      "meaning": "睡覺",
+      "example": "I sleep for seven hours.",
+      "exampleZh": "我睡七個小時。"
+    },
+    {
+      "id": "watch",
+      "unitId": "free-time",
+      "word": "watch",
+      "ipa": "/wɒtʃ/",
+      "posZh": "動詞",
+      "meaning": "看",
+      "example": "I watch a film at the weekend.",
+      "exampleZh": "我週末看電影。"
+    },
+    {
+      "id": "play",
+      "unitId": "free-time",
+      "word": "play",
+      "ipa": "/pleɪ/",
+      "posZh": "動詞",
+      "meaning": "玩；踢（球）",
+      "example": "I play football in the park.",
+      "exampleZh": "我在公園踢足球。"
+    },
+    {
+      "id": "buy",
+      "unitId": "free-time",
+      "word": "buy",
+      "ipa": "/baɪ/",
+      "posZh": "動詞",
+      "meaning": "買",
+      "example": "I buy fruit at the shop.",
+      "exampleZh": "我在商店買水果。"
+    },
+    {
+      "id": "help",
+      "unitId": "free-time",
+      "word": "help",
+      "ipa": "/help/",
+      "posZh": "動詞",
+      "meaning": "幫忙",
+      "example": "I help my mother at home.",
+      "exampleZh": "我在家幫媽媽。"
+    },
+    {
+      "id": "hot",
+      "unitId": "weather",
+      "word": "hot",
+      "ipa": "/hɒt/",
+      "posZh": "形容詞",
+      "meaning": "熱",
+      "example": "It is hot today.",
+      "exampleZh": "今天很熱。"
+    },
+    {
+      "id": "cold",
+      "unitId": "weather",
+      "word": "cold",
+      "ipa": "/kəʊld/",
+      "posZh": "形容詞",
+      "meaning": "冷",
+      "example": "It is cold in the morning.",
+      "exampleZh": "早上很冷。"
+    },
+    {
+      "id": "rain",
+      "unitId": "weather",
+      "word": "rain",
+      "ipa": "/reɪn/",
+      "posZh": "動詞",
+      "meaning": "下雨",
+      "example": "It can rain in the afternoon.",
+      "exampleZh": "下午有時會下雨。"
+    },
+    {
+      "id": "sunny",
+      "unitId": "weather",
+      "word": "sunny",
+      "ipa": "/ˈsʌni/",
+      "posZh": "形容詞",
+      "meaning": "晴朗",
+      "example": "It is sunny today.",
+      "exampleZh": "今天是晴天。"
+    },
+    {
+      "id": "shirt",
+      "unitId": "clothes",
+      "word": "shirt",
+      "ipa": "/ʃɜːt/",
+      "posZh": "名詞",
+      "meaning": "襯衫",
+      "example": "I wear a white shirt to work.",
+      "exampleZh": "我穿白襯衫上班。"
+    },
+    {
+      "id": "shoes",
+      "unitId": "clothes",
+      "word": "shoes",
+      "ipa": "/ʃuːz/",
+      "posZh": "名詞",
+      "meaning": "鞋子",
+      "example": "These shoes are new.",
+      "exampleZh": "這雙鞋是新的。"
+    },
+    {
+      "id": "coat",
+      "unitId": "clothes",
+      "word": "coat",
+      "ipa": "/kəʊt/",
+      "posZh": "名詞",
+      "meaning": "外套",
+      "example": "I wear a coat when it is cold.",
+      "exampleZh": "天冷的時候我穿外套。"
+    },
+    {
+      "id": "trousers",
+      "unitId": "clothes",
+      "word": "trousers",
+      "ipa": "/ˈtraʊzəz/",
+      "posZh": "名詞（複數）",
+      "meaning": "長褲（英式）",
+      "example": "I need black trousers for work.",
+      "exampleZh": "我上班需要黑色長褲。"
+    }
+  ]
+}
